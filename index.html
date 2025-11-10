@@ -1,0 +1,458 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   BMW App with More Features
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Roboto', sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-gray-100 min-h-screen flex flex-col">
+  <!-- Header / Navbar -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+   <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+    <div class="flex items-center space-x-3">
+     <img alt="BMW logo, circular emblem with blue and white quadrants" class="w-12 h-12" height="48" src="https://storage.googleapis.com/a1aa/image/a4b0c9e3-4070-4a87-6fe3-4c787f04f1db.jpg" width="48"/>
+     <h1 class="text-2xl font-bold text-gray-800">
+      BMW
+     </h1>
+    </div>
+    <nav class="hidden md:flex space-x-8 text-gray-700 font-semibold">
+     <a class="hover:text-blue-700 transition" href="#models">
+      Models
+     </a>
+     <a class="hover:text-blue-700 transition" href="#services">
+      Services
+     </a>
+     <a class="hover:text-blue-700 transition" href="#news">
+      News
+     </a>
+     <a class="hover:text-blue-700 transition" href="#gallery">
+      Gallery
+     </a>
+     <a class="hover:text-blue-700 transition" href="#testimonials">
+      Testimonials
+     </a>
+     <a class="hover:text-blue-700 transition" href="#contact">
+      Contact
+     </a>
+    </nav>
+    <div class="md:hidden">
+     <button aria-label="Toggle menu" class="text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-600" id="menu-btn">
+      <i class="fas fa-bars fa-lg">
+      </i>
+     </button>
+    </div>
+   </div>
+   <!-- Mobile menu -->
+   <nav class="hidden bg-white shadow-md md:hidden" id="mobile-menu">
+    <a class="block px-4 py-3 border-b border-gray-200 hover:bg-blue-50" href="#models">
+     Models
+    </a>
+    <a class="block px-4 py-3 border-b border-gray-200 hover:bg-blue-50" href="#services">
+     Services
+    </a>
+    <a class="block px-4 py-3 border-b border-gray-200 hover:bg-blue-50" href="#news">
+     News
+    </a>
+    <a class="block px-4 py-3 border-b border-gray-200 hover:bg-blue-50" href="#gallery">
+     Gallery
+    </a>
+    <a class="block px-4 py-3 border-b border-gray-200 hover:bg-blue-50" href="#testimonials">
+     Testimonials
+    </a>
+    <a class="block px-4 py-3 hover:bg-blue-50" href="#contact">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main class="flex-grow container mx-auto px-4 py-8">
+   <!-- Hero Section -->
+   <section class="relative bg-white rounded-lg shadow-lg overflow-hidden mb-12">
+    <img alt="BMW luxury car front view on a scenic road with mountains in the background" class="w-full object-cover h-64 sm:h-96" height="500" src="https://storage.googleapis.com/a1aa/image/a656ad07-6323-4ffa-7583-388660dc5dc8.jpg" width="1200"/>
+    <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col justify-center items-center text-center px-4">
+     <h2 class="text-white text-3xl sm:text-5xl font-extrabold mb-4">
+      Experience Ultimate Driving Pleasure
+     </h2>
+     <p class="text-white text-lg sm:text-xl max-w-2xl">
+      Discover the latest BMW models with cutting-edge technology and unmatched performance.
+     </p>
+     <a class="mt-6 inline-block bg-blue-700 hover:bg-blue-800 text-white font-semibold py-3 px-6 rounded-lg transition" href="#models">
+      Explore Models
+     </a>
+    </div>
+   </section>
+   <!-- Models Section -->
+   <section class="mb-12" id="models">
+    <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+     BMW Models
+    </h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+     <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+      <img alt="BMW 3 Series Sedan, sleek silver car parked on urban street" class="w-full h-48 object-cover" height="250" src="https://storage.googleapis.com/a1aa/image/0c9815e3-3c20-4592-1465-612e2c85efa1.jpg" width="400"/>
+      <div class="p-4">
+       <h4 class="text-xl font-semibold text-gray-800 mb-2">
+        BMW 3 Series
+       </h4>
+       <p class="text-gray-600 mb-4">
+        The perfect balance of performance and luxury in a compact sedan.
+       </p>
+       <button class="w-full bg-blue-700 hover:bg-blue-800 text-white py-2 rounded font-semibold transition flex items-center justify-center space-x-2" onclick="alert('More details about BMW 3 Series coming soon!')">
+        <i class="fas fa-info-circle">
+        </i>
+        <span>
+         Details
+        </span>
+       </button>
+      </div>
+     </div>
+     <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+      <img alt="BMW X5 SUV, black luxury SUV driving on mountain road" class="w-full h-48 object-cover" height="250" src="https://storage.googleapis.com/a1aa/image/b403bb2b-09fc-447e-92e4-57c299ed443a.jpg" width="400"/>
+      <div class="p-4">
+       <h4 class="text-xl font-semibold text-gray-800 mb-2">
+        BMW X5
+       </h4>
+       <p class="text-gray-600 mb-4">
+        A spacious and powerful SUV designed for adventure and comfort.
+       </p>
+       <button class="w-full bg-blue-700 hover:bg-blue-800 text-white py-2 rounded font-semibold transition flex items-center justify-center space-x-2" onclick="alert('More details about BMW X5 coming soon!')">
+        <i class="fas fa-info-circle">
+        </i>
+        <span>
+         Details
+        </span>
+       </button>
+      </div>
+     </div>
+     <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+      <img alt="BMW i8 Sports Car, futuristic blue and white hybrid sports car on racetrack" class="w-full h-48 object-cover" height="250" src="https://storage.googleapis.com/a1aa/image/a3e57c42-900d-4893-0faf-20066cf6a54d.jpg" width="400"/>
+      <div class="p-4">
+       <h4 class="text-xl font-semibold text-gray-800 mb-2">
+        BMW i8
+       </h4>
+       <p class="text-gray-600 mb-4">
+        A futuristic plug-in hybrid sports car combining performance and sustainability.
+       </p>
+       <button class="w-full bg-blue-700 hover:bg-blue-800 text-white py-2 rounded font-semibold transition flex items-center justify-center space-x-2" onclick="alert('More details about BMW i8 coming soon!')">
+        <i class="fas fa-info-circle">
+        </i>
+        <span>
+         Details
+        </span>
+       </button>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Services Section -->
+   <section class="mb-12" id="services">
+    <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+     Our Services
+    </h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 text-center">
+     <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition flex flex-col items-center cursor-pointer" onclick="alert('Book your BMW maintenance service now!')">
+      <i class="fas fa-tools fa-3x text-blue-700 mb-4">
+      </i>
+      <h4 class="text-xl font-semibold mb-2">
+       Maintenance
+      </h4>
+      <p class="text-gray-600">
+       Expert servicing and repairs to keep your BMW running perfectly.
+      </p>
+     </div>
+     <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition flex flex-col items-center cursor-pointer" onclick="alert('Schedule your BMW test drive today!')">
+      <i class="fas fa-car-side fa-3x text-blue-700 mb-4">
+      </i>
+      <h4 class="text-xl font-semibold mb-2">
+       Test Drive
+      </h4>
+      <p class="text-gray-600">
+       Book a test drive and experience the thrill of driving a BMW.
+      </p>
+     </div>
+     <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition flex flex-col items-center cursor-pointer" onclick="alert('Explore BMW customization options!')">
+      <i class="fas fa-cogs fa-3x text-blue-700 mb-4">
+      </i>
+      <h4 class="text-xl font-semibold mb-2">
+       Customization
+      </h4>
+      <p class="text-gray-600">
+       Personalize your BMW with our exclusive customization options.
+      </p>
+     </div>
+     <div class="bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition flex flex-col items-center cursor-pointer" onclick="alert('Learn about BMW warranty packages!')">
+      <i class="fas fa-shield-alt fa-3x text-blue-700 mb-4">
+      </i>
+      <h4 class="text-xl font-semibold mb-2">
+       Warranty
+      </h4>
+      <p class="text-gray-600">
+       Comprehensive warranty packages for your peace of mind.
+      </p>
+     </div>
+    </div>
+   </section>
+   <!-- News Section -->
+   <section class="mb-12" id="news">
+    <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+     Latest News
+    </h3>
+    <div class="space-y-6 max-w-4xl mx-auto">
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col sm:flex-row hover:shadow-xl transition cursor-pointer" onclick="alert('Read full article: BMW Launches New Electric Model')">
+      <img alt="BMW new model launch event with cars displayed on stage and audience" class="w-full sm:w-48 h-48 object-cover" height="250" src="https://storage.googleapis.com/a1aa/image/86fd5ff4-1b49-451c-3409-d48719597c6e.jpg" width="400"/>
+      <div class="p-4 flex flex-col justify-between">
+       <h4 class="text-xl font-semibold text-gray-800 mb-2">
+        BMW Launches New Electric Model
+       </h4>
+       <p class="text-gray-600 mb-4">
+        BMW has unveiled its latest electric vehicle, combining luxury with sustainability.
+       </p>
+       <a class="text-blue-700 font-semibold hover:underline flex items-center space-x-1" href="#" onclick="event.preventDefault(); alert('Read full article: BMW Launches New Electric Model')">
+        <span>
+         Read More
+        </span>
+        <i class="fas fa-arrow-right">
+        </i>
+       </a>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col sm:flex-row hover:shadow-xl transition cursor-pointer" onclick="alert('Read full article: Upgraded BMW Service Centers')">
+      <img alt="BMW service center with technicians working on cars and modern equipment" class="w-full sm:w-48 h-48 object-cover" height="250" src="https://storage.googleapis.com/a1aa/image/75bed131-b6a9-4a56-b925-afb0f5164bfc.jpg" width="400"/>
+      <div class="p-4 flex flex-col justify-between">
+       <h4 class="text-xl font-semibold text-gray-800 mb-2">
+        Upgraded BMW Service Centers
+       </h4>
+       <p class="text-gray-600 mb-4">
+        Our service centers now feature state-of-the-art technology for faster repairs.
+       </p>
+       <a class="text-blue-700 font-semibold hover:underline flex items-center space-x-1" href="#" onclick="event.preventDefault(); alert('Read full article: Upgraded BMW Service Centers')">
+        <span>
+         Read More
+        </span>
+        <i class="fas fa-arrow-right">
+        </i>
+       </a>
+      </div>
+     </article>
+     <article class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col sm:flex-row hover:shadow-xl transition cursor-pointer" onclick="alert('Read full article: BMW Sponsors International Sports Event')">
+      <img alt="BMW sponsoring a major sports event with branded banners and cars on display" class="w-full sm:w-48 h-48 object-cover" height="250" src="https://storage.googleapis.com/a1aa/image/9891c13e-1436-49b3-fbc3-2c5121ea4339.jpg" width="400"/>
+      <div class="p-4 flex flex-col justify-between">
+       <h4 class="text-xl font-semibold text-gray-800 mb-2">
+        BMW Sponsors International Sports Event
+       </h4>
+       <p class="text-gray-600 mb-4">
+        BMW proudly sponsors the upcoming international sports championship.
+       </p>
+       <a class="text-blue-700 font-semibold hover:underline flex items-center space-x-1" href="#" onclick="event.preventDefault(); alert('Read full article: BMW Sponsors International Sports Event')">
+        <span>
+         Read More
+        </span>
+        <i class="fas fa-arrow-right">
+        </i>
+       </a>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Gallery Section -->
+   <section class="mb-12" id="gallery">
+    <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+     Gallery
+    </h3>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 max-w-6xl mx-auto">
+     <img alt="BMW M4 Coupe in metallic blue parked on city street at sunset" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW M4 Coupe in metallic blue parked on city street at sunset', 'https://placehold.co/1200x900?text=BMW+M4+Coupe+Metallic+Blue')" src="https://storage.googleapis.com/a1aa/image/cd44c026-b030-4555-0477-7be12e555430.jpg" width="400"/>
+     <img alt="BMW X3 SUV in white driving through forest road with autumn leaves" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW X3 SUV in white driving through forest road with autumn leaves', 'https://placehold.co/1200x900?text=BMW+X3+SUV+White+Forest')" src="https://storage.googleapis.com/a1aa/image/4deaf9ec-76fb-4626-dbd1-5778cb7ea0a6.jpg" width="400"/>
+     <img alt="BMW iX electric SUV in silver charging at modern station" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW iX electric SUV in silver charging at modern station', 'https://placehold.co/1200x900?text=BMW+iX+Electric+SUV+Charging')" src="https://storage.googleapis.com/a1aa/image/6d022fb3-327f-468b-a672-f6844e7d3d33.jpg" width="400"/>
+     <img alt="BMW Z4 Roadster in red convertible driving on coastal highway" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW Z4 Roadster in red convertible driving on coastal highway', 'https://placehold.co/1200x900?text=BMW+Z4+Roadster+Red+Convertible')" src="https://storage.googleapis.com/a1aa/image/10f1499c-f339-4995-e678-29e8594601e7.jpg" width="400"/>
+     <img alt="BMW 7 Series luxury sedan in black parked in front of modern building" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW 7 Series luxury sedan in black parked in front of modern building', 'https://placehold.co/1200x900?text=BMW+7+Series+Luxury+Sedan')" src="https://storage.googleapis.com/a1aa/image/fe3383db-a976-44f8-b588-f67e02f691f7.jpg" width="400"/>
+     <img alt="BMW M5 sports sedan in dark gray speeding on racetrack" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW M5 sports sedan in dark gray speeding on racetrack', 'https://placehold.co/1200x900?text=BMW+M5+Sports+Sedan+Dark+Gray')" src="https://storage.googleapis.com/a1aa/image/5167d6e9-6dca-4eea-9176-eaa59faf96e8.jpg" width="400"/>
+     <img alt="BMW X7 luxury SUV in white parked in snowy mountain landscape" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW X7 luxury SUV in white parked in snowy mountain landscape', 'https://placehold.co/1200x900?text=BMW+X7+Luxury+SUV+Snow')" src="https://storage.googleapis.com/a1aa/image/a2cd66a6-197f-41bf-49dc-8a91d7658144.jpg" width="400"/>
+     <img alt="BMW i4 electric sedan in blue driving on highway with city skyline" class="rounded-lg shadow-md cursor-pointer hover:scale-105 transition transform" height="300" onclick="openModal('BMW i4 electric sedan in blue driving on highway with city skyline', 'https://placehold.co/1200x900?text=BMW+i4+Electric+Sedan+Blue')" src="https://storage.googleapis.com/a1aa/image/9951eaf3-c2ef-43c3-de97-b6ac1868f77c.jpg" width="400"/>
+    </div>
+   </section>
+   <!-- Testimonials Section -->
+   <section class="mb-12" id="testimonials">
+    <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+     Testimonials
+    </h3>
+    <div class="max-w-4xl mx-auto space-y-8">
+     <div class="bg-white rounded-lg shadow-md p-6">
+      <p class="text-gray-700 italic mb-4">
+       "Driving my BMW X5 has been an absolute joy. The performance and comfort are unmatched."
+      </p>
+      <div class="flex items-center space-x-4">
+       <img alt="Portrait of a smiling middle-aged man with short hair and glasses" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/494f1921-765d-46e9-32d9-e11d10eaac35.jpg" width="48"/>
+       <div>
+        <p class="font-semibold text-gray-800">
+         Rajesh Kumar
+        </p>
+        <p class="text-sm text-gray-500">
+         BMW X5 Owner
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white rounded-lg shadow-md p-6">
+      <p class="text-gray-700 italic mb-4">
+       "The BMW i8 is a masterpiece of design and technology. I love every moment behind the wheel."
+      </p>
+      <div class="flex items-center space-x-4">
+       <img alt="Portrait of a young woman with long hair smiling outdoors" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/e5a09265-ebef-4cd2-5a22-4ef40ce74963.jpg" width="48"/>
+       <div>
+        <p class="font-semibold text-gray-800">
+         Anjali Singh
+        </p>
+        <p class="text-sm text-gray-500">
+         BMW i8 Owner
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="bg-white rounded-lg shadow-md p-6">
+      <p class="text-gray-700 italic mb-4">
+       "Excellent customer service and a fantastic range of models to choose from. Highly recommend BMW."
+      </p>
+      <div class="flex items-center space-x-4">
+       <img alt="Portrait of a smiling man with beard and casual shirt" class="w-12 h-12 rounded-full object-cover" height="48" src="https://storage.googleapis.com/a1aa/image/1e490d0c-0757-4eee-e4e0-5b034f37049b.jpg" width="48"/>
+       <div>
+        <p class="font-semibold text-gray-800">
+         Vikram Patel
+        </p>
+        <p class="text-sm text-gray-500">
+         BMW Enthusiast
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Contact Section -->
+   <section class="mb-12 max-w-3xl mx-auto bg-white rounded-lg shadow-md p-8" id="contact">
+    <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">
+     Contact Us
+    </h3>
+    <form action="#" class="space-y-6" method="POST" onsubmit="submitContactForm(event)">
+     <div>
+      <label class="block text-gray-700 font-semibold mb-2" for="name">
+       Name
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="name" name="name" placeholder="Your full name" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-2" for="email">
+       Email
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="email" name="email" placeholder="you@example.com" required="" type="email"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-2" for="message">
+       Message
+      </label>
+      <textarea class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-600" id="message" name="message" placeholder="Write your message here" required="" rows="4"></textarea>
+     </div>
+     <button class="w-full bg-blue-700 hover:bg-blue-800 text-white font-semibold py-3 rounded-md transition" type="submit">
+      Send Message
+     </button>
+    </form>
+   </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-6">
+   <div class="container mx-auto px-4 flex flex-col sm:flex-row justify-between items-center text-gray-600 text-sm">
+    <p>
+     © 2024 BMW. All rights reserved.
+    </p>
+    <div class="flex space-x-6 mt-4 sm:mt-0">
+     <a aria-label="Facebook" class="hover:text-blue-700 transition" href="https://www.facebook.com/BMW" rel="noopener noreferrer" target="_blank">
+      <i class="fab fa-facebook fa-lg">
+      </i>
+     </a>
+     <a aria-label="Twitter" class="hover:text-blue-700 transition" href="https://twitter.com/BMW" rel="noopener noreferrer" target="_blank">
+      <i class="fab fa-twitter fa-lg">
+      </i>
+     </a>
+     <a aria-label="Instagram" class="hover:text-blue-700 transition" href="https://www.instagram.com/bmw/" rel="noopener noreferrer" target="_blank">
+      <i class="fab fa-instagram fa-lg">
+      </i>
+     </a>
+     <a aria-label="LinkedIn" class="hover:text-blue-700 transition" href="https://www.linkedin.com/company/bmw/" rel="noopener noreferrer" target="_blank">
+      <i class="fab fa-linkedin fa-lg">
+      </i>
+     </a>
+    </div>
+   </div>
+  </footer>
+  <!-- Modal for Gallery -->
+  <div aria-hidden="true" aria-modal="true" class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center p-4 hidden" id="gallery-modal" role="dialog">
+   <div class="bg-white rounded-lg overflow-hidden max-w-4xl w-full relative">
+    <button aria-label="Close gallery modal" class="absolute top-3 right-3 text-gray-700 hover:text-gray-900 focus:outline-none" id="modal-close-btn">
+     <i class="fas fa-times fa-lg">
+     </i>
+    </button>
+    <img alt="" class="w-full h-auto object-contain" id="modal-image" src=""/>
+    <p class="p-4 text-center text-gray-800 font-semibold" id="modal-caption">
+    </p>
+   </div>
+  </div>
+  <script>
+   // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Gallery modal functionality
+    const galleryModal = document.getElementById('gallery-modal');
+    const modalImage = document.getElementById('modal-image');
+    const modalCaption = document.getElementById('modal-caption');
+    const modalCloseBtn = document.getElementById('modal-close-btn');
+
+    function openModal(altText, src) {
+      modalImage.src = src;
+      modalImage.alt = altText;
+      modalCaption.textContent = altText;
+      galleryModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    modalCloseBtn.addEventListener('click', () => {
+      galleryModal.classList.add('hidden');
+      modalImage.src = '';
+      modalImage.alt = '';
+      modalCaption.textContent = '';
+      document.body.style.overflow = '';
+    });
+
+    galleryModal.addEventListener('click', (e) => {
+      if (e.target === galleryModal) {
+        modalCloseBtn.click();
+      }
+    });
+
+    // Contact form submission simulation
+    function submitContactForm(event) {
+      event.preventDefault();
+      const name = event.target.name.value.trim();
+      const email = event.target.email.value.trim();
+      const message = event.target.message.value.trim();
+
+      if (name && email && message) {
+        alert(`Thank you, ${name}! Your message has been received. We will contact you at ${email}.`);
+        event.target.reset();
+      } else {
+        alert('Please fill in all fields before submitting.');
+      }
+    }
+  </script>
+ </body>
+</html>
